@@ -10,7 +10,7 @@ has a bug.
 The bug is that the server can't host WFS that are over 300,000 points. 
 
 New waterlevel data requirements:
-USGS NGWMN requires a daily average of the  water level data, they do not want hourly readings
+USGS NGWMN requires a daily average of the  water level data, they do not want hourly readings.
 The daily average water level readings need to be a measure of depth below ground surface. Paul calculates this.
 USGS NGWMN requires a quality field.  Paul calculated this field. It is a measure of the difference from the manual measurement (i.e. field measurement)
 USGS NGWMN requires a USGS ID field or at least a cross-walk from Location ID to USGS ID.
