@@ -5,7 +5,7 @@ Contacts for this project: Hopkins, Candice <chopkins@usgs.gov>   Paul Inkenbran
 
 USGS NGWMN requires Web Feature Services (WFS) so that they can return XML for their application.  
 To host WFS on ArcGIS Server, the tables must be converted to point features (x,y data)
-Our server is ArcGIS 10.5.1.  We may upgrade in the future, but for now, this server installation
+Our server is ArcGIS 10.9.1.  We may upgrade in the future, but for now, this server installation
 has a bug.
 The bug is that the server can't host WFS that are over 300,000 points. 
 
