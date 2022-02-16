@@ -25,7 +25,7 @@ https://webmaps.geology.utah.gov/arcgis/services/Groundwater/NGWMN_USGS_V2/MapSe
 To publish the service
 1. Take Paul's CSV of the data and display x,y (long, lat) values in NAD 1983
 2. Project the x,y event data to NAD 1983 UTM 12 N (data management-project)
-3. Import the new water level data into the groundwater SDE (nrwugspgressp 5432) 
+3. Import the new water level data into the groundwater SDE (postgres.geology.utah.gov 5432) 
 4. Examine if the new water level points line up with the monitoring location points. Edit and move
 the water level points to line up with the matching monitoring location (based on locationid or usgsid).  The points differ
 in distance by 0.1-1m.  This may be an old measured gps problem or something else. Paul is going to look
